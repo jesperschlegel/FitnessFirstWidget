@@ -1038,6 +1038,12 @@
     "netpulse_uuid": "b706795e-bcee-4932-8f2e-a654ca7890da"
   },
   {
+    "name": "München - Glockenbach - Female",
+    "url_id": "muenchen-glockenbach-female",
+    "usage_id": "3356157400",
+    "netpulse_uuid": "6e46a8a6-c2b4-45c0-9f18-06d4feaef402"
+  },
+  {
     "name": "München - Haidhausen",
     "url_id": "muenchen-haidhausen",
     "usage_id": "1363429860",

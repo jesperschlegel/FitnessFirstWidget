@@ -213,6 +213,7 @@ This widget collects anonymous usage statistics.
 | Mörfelden-Walldorf                                      | 2141507670 |
 | München - Am Marienplatz                                | 1356285290 |
 | München - Der Bogen                                     | 1862102410 |
+| München - Glockenbach - Female                          | 3356157400 |
 | München - Haidhausen                                    | 1363429860 |
 | München - Hofstatt                                      | 1218422750 |
 | München - Laim                                          | 1356095110 |
